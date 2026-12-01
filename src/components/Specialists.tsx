@@ -16,7 +16,7 @@ function Specialists() {
 
               <article className="specialist-card">
                 <img
-                  src="/images/socio-1.jpg"
+                  src={`${import.meta.env.BASE_URL}images/socio-1.jpg`}
                   alt="Sócio 1"
                 />
 
@@ -43,7 +43,7 @@ function Specialists() {
 
               <article className="specialist-card">
                 <img
-                  src="/images/socio-2.jpg"
+                  src={`${import.meta.env.BASE_URL}images/socio-2.jpg`}
                   alt="Sócio 2"
                 />
 
@@ -62,7 +62,7 @@ function Specialists() {
 
               <article className="specialist-card">
                 <img
-                  src="/images/socio-3.jpg"
+                  src={`${import.meta.env.BASE_URL}images/socio-3.jpg`}
                   alt="Sócio 3"
                 />
 
