@@ -16,10 +16,6 @@ function Contact() {
     setIsSending(true)
     setStatus('')
 
-    console.log(
-    'Public Key carregada:',
-    Boolean(import.meta.env.VITE_EMAILJS_PUBLIC_KEY)
-    )
 
     try {
       await emailjs.sendForm(
